@@ -1,0 +1,7 @@
+transaction_id,sale_date,customer_id,product_id,product_name,category,quantity,unit_price,region
+T1001,2026-01-03,C001,P001,Wireless Mouse,Electronics,2,24.99,West
+T1001,2026-01-03,C001,P003,USB-C Cable,Electronics,1,9.50,West
+T1002,2026-01-04,C002,P002,Ceramic Mug,Home,3,12.00,East
+T1003,2026-01-05,C003,P001,Wireless Mouse,Electronics,1,24.99,North
+T1004,2026-01-05,C001,P004,Notebook,Stationery,5,4.25,West
+T1005,2026-01-06,C004,P002,Ceramic Mug,Home,2,12.00,South
